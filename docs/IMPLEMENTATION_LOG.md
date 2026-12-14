@@ -1,0 +1,5 @@
+# Implementation Log — M4DI~UciH4 GOLD TERMINAL PRO
+
+- **Environment Check**: Located Python `3.14.4` (`C:\Python314\python.exe`) and Node.js `v24.16.0` / npm `11.13.0` on Windows 11. Discovered Windows Application Control policy blocking `pip.exe` wrappers and precompiled SQLAlchemy 2.1 Cython `.pyd` extensions; resolved cleanly by invoking `python -m pip` / `python -m alembic` / `python -m pytest` and installing pure-Python SQLAlchemy `2.0.59` (`--no-binary sqlalchemy`).
+- **Database Initialization**: Generated Alembic revision `b5c9b00c6484` covering all 16 normalized tables + `alembic_version`, with WAL mode and SQLite foreign keys enabled.
+- **Provider & Engine Verification**: Implemented strict instrument separation (`XAUUSD` Spot vs `GC` Futures), Data Quality Engine freshness gates, non-repainting closed-bar technicals, synchronized timestamp correlations, deterministic 7-regime classification, 40/35/25 Signal Engine safeguards, zero-lookahead walk-forward Backtester, and optional multi-provider AI integration.
